@@ -429,32 +429,32 @@ CREATE_PROJECTILE_HOLLOWPOINT(eightbysix)
 
 
 /////////////////////////////////////////////////////////////////////////////////////////
-// 8.6mm - 8.6x63mm
+// 10mm caseless cal - 10x45mm caseless
 /////////////////////////////////////////////////////////////////////////////////////////
 
-CREATE_PROJECTILE_BASE(eightbysix)
+CREATE_PROJECTILE_BASE(colmar)
 	damage = BULLET_DAMAGE_MODERATE
 	BULLET_DEFINE_HUD("pistol")
 	fire_sound = 'sound/weapons/gunshot2.ogg'
 	BULLET_DEFINE_STANDARD_MATERIALS
 
-CREATE_PROJECTILE_PRACTICE(eightbysix)
+CREATE_PROJECTILE_PRACTICE(colmar)
 	damage = BULLET_DAMAGE_LOW
 	BULLET_DEFINE_HUD("smg_light")
 	BULLET_DEFINE_BLUNT
 
-CREATE_PROJECTILE_RUBBER(eightbysix)
+CREATE_PROJECTILE_RUBBER(colmar)
 	armor_penetration = BULLET_PENETRATION_POOR
 	damage = BULLET_DAMAGE_MILD
 	agony = BULLET_DAMAGE_HIGH
 	check_armour = "melee"
 	BULLET_DEFINE_BLUNT
 
-CREATE_PROJECTILE_ARMORPIERCING(eightbysix)
+CREATE_PROJECTILE_ARMORPIERCING(colmar)
 	armor_penetration = BULLET_PENETRATION_GREAT
 	BULLET_DEFINE_HUD("pistol_ap")
 
-CREATE_PROJECTILE_HOLLOWPOINT(eightbysix)
+CREATE_PROJECTILE_HOLLOWPOINT(colmar)
 	armor_penetration = BULLET_PENETRATION_POOR
 	BULLET_DEFINE_HUD("pistol_hollow")
 
