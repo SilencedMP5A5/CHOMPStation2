@@ -109,7 +109,7 @@
 /////////////////////////////////////////////////////////////////////////////////////////
 
 // standard_ninemm guns
-CREATE_MAGAZINE_VARIANTS(standard_ninemm, ninemm, "9mm", 'modular_alpha_gattening/icons/obj/magazines.dmi', "pistol_light", TRUE, 20)
+CREATE_MAGAZINE_VARIANTS(standard_ninemm, ninemm, "9mm", 'modular_alpha_gattening/icons/obj/magazines.dmi', "pistol_light", TRUE, 17)
 CREATE_MAGAZINE_EXTENDED(standard_ninemm, "9mm", 'icons/obj/ammo.dmi', "9mm", TRUE, 30)
 CREATE_MAGAZINE_DRUM(standard_ninemm, "9mm", 'icons/obj/ammo.dmi', "ashot-mag", TRUE, 50)
 // Ammo box
@@ -125,6 +125,15 @@ CREATE_MAGAZINE_EXTENDED(testtenmil, "10mm", 'icons/obj/ammo.dmi', "10mm", TRUE,
 CREATE_MAGAZINE_DRUM(testtenmil, "10mm", 'icons/obj/ammo.dmi', "ashot-mag", TRUE, 50)
 // Ammo box
 CREATE_AMMOBOX_VARIANTS(tenmm, "10mm", 'icons/obj/ammo.dmi', "boxhrifle", TRUE, 50)
+
+/////////////////////////////////////////////////////////////////////////////////////////
+// 11mm
+/////////////////////////////////////////////////////////////////////////////////////////
+
+// heavy pistols SDF, NT
+CREATE_MAGAZINE_VARIANTS(standard_elevenmm, elevenmm, "11x40mm", 'modular_alpha_gattening/icons/obj/magazines.dmi', "pistol_heavy", TRUE, 10)
+// Ammo box
+CREATE_AMMOBOX_VARIANTS(elevenmm, "11x40mm", 'icons/obj/ammo.dmi', "boxhrifle", TRUE, 50)
 
 /////////////////////////////////////////////////////////////////////////////////////////
 // NEXT AMMO

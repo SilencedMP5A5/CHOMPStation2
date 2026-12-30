@@ -69,30 +69,30 @@ CREATE_PROJECTILE_HOLLOWPOINT(tenmm)
 /////////////////////////////////////////////////////////////////////////////////////////
 
 CREATE_PROJECTILE_BASE(elevenmm)
-	damage = BULLET_DAMAGE_MODERATE
-	BULLET_DEFINE_HUD("pistol")
+	damage = BULLET_DAMAGE_HIGH
+	BULLET_DEFINE_HUD("revolver")
 	fire_sound = 'sound/weapons/gunshot2.ogg'
 	BULLET_DEFINE_STANDARD_MATERIALS
 
 CREATE_PROJECTILE_PRACTICE(elevenmm)
 	damage = BULLET_DAMAGE_LOW
-	BULLET_DEFINE_HUD("smg_light")
+	BULLET_DEFINE_HUD("pistol_light")
 	BULLET_DEFINE_BLUNT
 
 CREATE_PROJECTILE_RUBBER(elevenmm)
 	armor_penetration = BULLET_PENETRATION_POOR
 	damage = BULLET_DAMAGE_MILD
-	agony = BULLET_DAMAGE_HIGH
+	agony = BULLET_DAMAGE_VERYHIGH
 	check_armour = "melee"
 	BULLET_DEFINE_BLUNT
 
 CREATE_PROJECTILE_ARMORPIERCING(elevenmm)
 	armor_penetration = BULLET_PENETRATION_GREAT
-	BULLET_DEFINE_HUD("pistol_ap")
+	BULLET_DEFINE_HUD("revolver_heavy")
 
 CREATE_PROJECTILE_HOLLOWPOINT(elevenmm)
 	armor_penetration = BULLET_PENETRATION_POOR
-	BULLET_DEFINE_HUD("pistol_hollow")
+	BULLET_DEFINE_HUD("revolver_small")
 
 /////////////////////////////////////////////////////////////////////////////////////////
 // 4.6mm - 4.6x22mm
@@ -100,7 +100,7 @@ CREATE_PROJECTILE_HOLLOWPOINT(elevenmm)
 
 CREATE_PROJECTILE_BASE(pequeno)
 	damage = BULLET_DAMAGE_MODERATE
-	BULLET_DEFINE_HUD("pistol")
+	BULLET_DEFINE_HUD("smg")
 	fire_sound = 'sound/weapons/gunshot2.ogg'
 	BULLET_DEFINE_STANDARD_MATERIALS
 
@@ -118,7 +118,7 @@ CREATE_PROJECTILE_RUBBER(pequeno)
 
 CREATE_PROJECTILE_ARMORPIERCING(pequeno)
 	armor_penetration = BULLET_PENETRATION_GREAT
-	BULLET_DEFINE_HUD("pistol_ap")
+	BULLET_DEFINE_HUD("smg_ap")
 
 /////////////////////////////////////////////////////////////////////////////////////////
 // 12mm - 12.7x50mm
@@ -126,29 +126,9 @@ CREATE_PROJECTILE_ARMORPIERCING(pequeno)
 
 CREATE_PROJECTILE_BASE(shortfifty)
 	damage = BULLET_DAMAGE_MODERATE
-	BULLET_DEFINE_HUD("pistol")
+	BULLET_DEFINE_HUD("revolver_heavy")
 	fire_sound = 'sound/weapons/gunshot2.ogg'
 	BULLET_DEFINE_STANDARD_MATERIALS
-
-CREATE_PROJECTILE_PRACTICE(shortfifty)
-	damage = BULLET_DAMAGE_LOW
-	BULLET_DEFINE_HUD("smg_light")
-	BULLET_DEFINE_BLUNT
-
-CREATE_PROJECTILE_RUBBER(shortfifty)
-	armor_penetration = BULLET_PENETRATION_POOR
-	damage = BULLET_DAMAGE_MILD
-	agony = BULLET_DAMAGE_HIGH
-	check_armour = "melee"
-	BULLET_DEFINE_BLUNT
-
-CREATE_PROJECTILE_ARMORPIERCING(shortfifty)
-	armor_penetration = BULLET_PENETRATION_GREAT
-	BULLET_DEFINE_HUD("pistol_ap")
-
-CREATE_PROJECTILE_HOLLOWPOINT(shortfifty)
-	armor_penetration = BULLET_PENETRATION_POOR
-	BULLET_DEFINE_HUD("pistol_hollow")
 
 /////////////////////////////////////////////////////////////////////////////////////////
 // 10mm caseless - 10x20mm caseless
@@ -159,11 +139,6 @@ CREATE_PROJECTILE_BASE(tencaseless)
 	BULLET_DEFINE_HUD("pistol")
 	fire_sound = 'sound/weapons/gunshot2.ogg'
 	BULLET_DEFINE_STANDARD_MATERIALS
-
-CREATE_PROJECTILE_PRACTICE(tencaseless)
-	damage = BULLET_DAMAGE_LOW
-	BULLET_DEFINE_HUD("smg_light")
-	BULLET_DEFINE_BLUNT
 
 CREATE_PROJECTILE_RUBBER(tencaseless)
 	armor_penetration = BULLET_PENETRATION_POOR
@@ -190,11 +165,6 @@ CREATE_PROJECTILE_BASE(elevencaseless)
 	fire_sound = 'sound/weapons/gunshot2.ogg'
 	BULLET_DEFINE_STANDARD_MATERIALS
 
-CREATE_PROJECTILE_PRACTICE(elevencaseless)
-	damage = BULLET_DAMAGE_LOW
-	BULLET_DEFINE_HUD("smg_light")
-	BULLET_DEFINE_BLUNT
-
 CREATE_PROJECTILE_RUBBER(elevencaseless)
 	armor_penetration = BULLET_PENETRATION_POOR
 	damage = BULLET_DAMAGE_MILD
@@ -216,29 +186,13 @@ CREATE_PROJECTILE_HOLLOWPOINT(elevencaseless)
 
 CREATE_PROJECTILE_BASE(fifteencaseless)
 	damage = BULLET_DAMAGE_MODERATE
-	BULLET_DEFINE_HUD("pistol")
+	BULLET_DEFINE_HUD("pistol_fire")
 	fire_sound = 'sound/weapons/gunshot2.ogg'
 	BULLET_DEFINE_STANDARD_MATERIALS
-
-CREATE_PROJECTILE_PRACTICE(fifteencaseless)
-	damage = BULLET_DAMAGE_LOW
-	BULLET_DEFINE_HUD("smg_light")
-	BULLET_DEFINE_BLUNT
-
-CREATE_PROJECTILE_RUBBER(fifteencaseless)
-	armor_penetration = BULLET_PENETRATION_POOR
-	damage = BULLET_DAMAGE_MILD
-	agony = BULLET_DAMAGE_HIGH
-	check_armour = "melee"
-	BULLET_DEFINE_BLUNT
 
 CREATE_PROJECTILE_ARMORPIERCING(fifteencaseless)
 	armor_penetration = BULLET_PENETRATION_GREAT
 	BULLET_DEFINE_HUD("pistol_ap")
-
-CREATE_PROJECTILE_HOLLOWPOINT(fifteencaseless)
-	armor_penetration = BULLET_PENETRATION_POOR
-	BULLET_DEFINE_HUD("pistol_hollow")
 
 /////////////////////////////////////////////////////////////////////////////////////////
 // 9mm slavic - 9x26mm
@@ -346,11 +300,6 @@ CREATE_PROJECTILE_BASE(fivemm)
 	fire_sound = 'sound/weapons/gunshot2.ogg'
 	BULLET_DEFINE_STANDARD_MATERIALS
 
-CREATE_PROJECTILE_PRACTICE(fivemm)
-	damage = BULLET_DAMAGE_LOW
-	BULLET_DEFINE_HUD("smg_light")
-	BULLET_DEFINE_BLUNT
-
 CREATE_PROJECTILE_RUBBER(fivemm)
 	armor_penetration = BULLET_PENETRATION_POOR
 	damage = BULLET_DAMAGE_MILD
@@ -362,39 +311,31 @@ CREATE_PROJECTILE_ARMORPIERCING(fivemm)
 	armor_penetration = BULLET_PENETRATION_GREAT
 	BULLET_DEFINE_HUD("pistol_ap")
 
-CREATE_PROJECTILE_HOLLOWPOINT(fivemm)
-	armor_penetration = BULLET_PENETRATION_POOR
-	BULLET_DEFINE_HUD("pistol_hollow")
-
 /////////////////////////////////////////////////////////////////////////////////////////
 // 5.5mm - 5.5x41mm
 /////////////////////////////////////////////////////////////////////////////////////////
 
 CREATE_PROJECTILE_BASE(fivebyfive)
 	damage = BULLET_DAMAGE_MODERATE
-	BULLET_DEFINE_HUD("pistol")
+	BULLET_DEFINE_HUD("rifle")
 	fire_sound = 'sound/weapons/gunshot2.ogg'
 	BULLET_DEFINE_STANDARD_MATERIALS
-
-CREATE_PROJECTILE_PRACTICE(fivebyfive)
-	damage = BULLET_DAMAGE_LOW
-	BULLET_DEFINE_HUD("smg_light")
-	BULLET_DEFINE_BLUNT
 
 CREATE_PROJECTILE_RUBBER(fivebyfive)
 	armor_penetration = BULLET_PENETRATION_POOR
 	damage = BULLET_DAMAGE_MILD
+	BULLET_DEFINE_HUD("rifle_special")
 	agony = BULLET_DAMAGE_HIGH
 	check_armour = "melee"
 	BULLET_DEFINE_BLUNT
 
 CREATE_PROJECTILE_ARMORPIERCING(fivebyfive)
 	armor_penetration = BULLET_PENETRATION_GREAT
-	BULLET_DEFINE_HUD("pistol_ap")
+	BULLET_DEFINE_HUD("rifle_ap")
 
 CREATE_PROJECTILE_HOLLOWPOINT(fivebyfive)
 	armor_penetration = BULLET_PENETRATION_POOR
-	BULLET_DEFINE_HUD("pistol_hollow")
+	BULLET_DEFINE_HUD("rifle_heavy")
 
 
 /////////////////////////////////////////////////////////////////////////////////////////
@@ -403,29 +344,30 @@ CREATE_PROJECTILE_HOLLOWPOINT(fivebyfive)
 
 CREATE_PROJECTILE_BASE(eightbysix)
 	damage = BULLET_DAMAGE_MODERATE
-	BULLET_DEFINE_HUD("pistol")
+	BULLET_DEFINE_HUD("rifle")
 	fire_sound = 'sound/weapons/gunshot2.ogg'
 	BULLET_DEFINE_STANDARD_MATERIALS
 
 CREATE_PROJECTILE_PRACTICE(eightbysix)
 	damage = BULLET_DAMAGE_LOW
-	BULLET_DEFINE_HUD("smg_light")
+	BULLET_DEFINE_HUD("rifle")
 	BULLET_DEFINE_BLUNT
 
 CREATE_PROJECTILE_RUBBER(eightbysix)
 	armor_penetration = BULLET_PENETRATION_POOR
 	damage = BULLET_DAMAGE_MILD
+	BULLET_DEFINE_HUD("rifle_special")
 	agony = BULLET_DAMAGE_HIGH
 	check_armour = "melee"
 	BULLET_DEFINE_BLUNT
 
 CREATE_PROJECTILE_ARMORPIERCING(eightbysix)
 	armor_penetration = BULLET_PENETRATION_GREAT
-	BULLET_DEFINE_HUD("pistol_ap")
+	BULLET_DEFINE_HUD("rifle_ap")
 
 CREATE_PROJECTILE_HOLLOWPOINT(eightbysix)
 	armor_penetration = BULLET_PENETRATION_POOR
-	BULLET_DEFINE_HUD("pistol_hollow")
+	BULLET_DEFINE_HUD("rifle_heavy")
 
 
 /////////////////////////////////////////////////////////////////////////////////////////
@@ -434,30 +376,64 @@ CREATE_PROJECTILE_HOLLOWPOINT(eightbysix)
 
 CREATE_PROJECTILE_BASE(colmar)
 	damage = BULLET_DAMAGE_MODERATE
-	BULLET_DEFINE_HUD("pistol")
+	BULLET_DEFINE_HUD("rifle")
 	fire_sound = 'sound/weapons/gunshot2.ogg'
 	BULLET_DEFINE_STANDARD_MATERIALS
-
-CREATE_PROJECTILE_PRACTICE(colmar)
-	damage = BULLET_DAMAGE_LOW
-	BULLET_DEFINE_HUD("smg_light")
-	BULLET_DEFINE_BLUNT
 
 CREATE_PROJECTILE_RUBBER(colmar)
 	armor_penetration = BULLET_PENETRATION_POOR
 	damage = BULLET_DAMAGE_MILD
+	BULLET_DEFINE_HUD("rifle_special")
 	agony = BULLET_DAMAGE_HIGH
 	check_armour = "melee"
 	BULLET_DEFINE_BLUNT
 
 CREATE_PROJECTILE_ARMORPIERCING(colmar)
 	armor_penetration = BULLET_PENETRATION_GREAT
-	BULLET_DEFINE_HUD("pistol_ap")
+	BULLET_DEFINE_HUD("rifle_ap")
 
 CREATE_PROJECTILE_HOLLOWPOINT(colmar)
 	armor_penetration = BULLET_PENETRATION_POOR
+	BULLET_DEFINE_HUD("rifle_heavy")
+
+/////////////////////////////////////////////////////////////////////////////////////////
+// 7.63mm - 7.63x40mm
+/////////////////////////////////////////////////////////////////////////////////////////
+
+CREATE_PROJECTILE_BASE(blyat)
+	damage = BULLET_DAMAGE_MODERATE
+	BULLET_DEFINE_HUD("pistol")
+	fire_sound = 'sound/weapons/gunshot2.ogg'
+	BULLET_DEFINE_STANDARD_MATERIALS
+
+CREATE_PROJECTILE_RUBBER(blyat)
+	armor_penetration = BULLET_PENETRATION_POOR
+	damage = BULLET_DAMAGE_MILD
+	agony = BULLET_DAMAGE_HIGH
+	check_armour = "melee"
+	BULLET_DEFINE_BLUNT
+
+CREATE_PROJECTILE_ARMORPIERCING(blyat)
+	armor_penetration = BULLET_PENETRATION_GREAT
+	BULLET_DEFINE_HUD("pistol_ap")
+
+CREATE_PROJECTILE_HOLLOWPOINT(blyat)
+	armor_penetration = BULLET_PENETRATION_POOR
 	BULLET_DEFINE_HUD("pistol_hollow")
 
+/////////////////////////////////////////////////////////////////////////////////////////
+// 14.5mm - 14.5x120mm
+/////////////////////////////////////////////////////////////////////////////////////////
+
+CREATE_PROJECTILE_BASE(amr)
+	damage = BULLET_DAMAGE_MODERATE
+	BULLET_DEFINE_HUD("sniper")
+	fire_sound = 'sound/weapons/gunshot2.ogg'
+	BULLET_DEFINE_STANDARD_MATERIALS
+
+CREATE_PROJECTILE_ARMORPIERCING(amr)
+	armor_penetration = BULLET_PENETRATION_GREAT
+	BULLET_DEFINE_HUD("sniper_fire")
 
 /////////////////////////////////////////////////////////////////////////////////////////
 // next size
