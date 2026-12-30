@@ -184,13 +184,13 @@ CREATE_PROJECTILE_HOLLOWPOINT(elevencaseless)
 // 15mm caseless - 15x40mm caseless - R76 Xeno Magnum unique
 /////////////////////////////////////////////////////////////////////////////////////////
 
-CREATE_PROJECTILE_BASE(fifteencaseless)
+CREATE_PROJECTILE_BASE(xenomag)
 	damage = BULLET_DAMAGE_MODERATE
 	BULLET_DEFINE_HUD("pistol_fire")
 	fire_sound = 'sound/weapons/gunshot2.ogg'
 	BULLET_DEFINE_STANDARD_MATERIALS
 
-CREATE_PROJECTILE_ARMORPIERCING(fifteencaseless)
+CREATE_PROJECTILE_ARMORPIERCING(xenomag)
 	armor_penetration = BULLET_PENETRATION_GREAT
 	BULLET_DEFINE_HUD("pistol_ap")
 

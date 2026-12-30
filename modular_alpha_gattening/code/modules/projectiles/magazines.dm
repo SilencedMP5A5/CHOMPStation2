@@ -113,7 +113,7 @@ CREATE_MAGAZINE_VARIANTS(standard_ninemm, ninemm, "9mm", 'modular_alpha_gattenin
 CREATE_MAGAZINE_EXTENDED(standard_ninemm, "9mm", 'icons/obj/ammo.dmi', "9mm", TRUE, 30)
 CREATE_MAGAZINE_DRUM(standard_ninemm, "9mm", 'icons/obj/ammo.dmi', "ashot-mag", TRUE, 50)
 // Ammo box
-CREATE_AMMOBOX_VARIANTS(tenmm, "9mm", 'icons/obj/ammo.dmi', "boxhrifle", TRUE, 50)
+CREATE_AMMOBOX_VARIANTS(tenmm, "9mm", 'icons/obj/ammo.dmi', "boxhrifle", TRUE, 51)
 
 /////////////////////////////////////////////////////////////////////////////////////////
 // 10mm
@@ -133,7 +133,119 @@ CREATE_AMMOBOX_VARIANTS(tenmm, "10mm", 'icons/obj/ammo.dmi', "boxhrifle", TRUE, 
 // heavy pistols SDF, NT
 CREATE_MAGAZINE_VARIANTS(standard_elevenmm, elevenmm, "11x40mm", 'modular_alpha_gattening/icons/obj/magazines.dmi', "pistol_heavy", TRUE, 10)
 // Ammo box
-CREATE_AMMOBOX_VARIANTS(elevenmm, "11x40mm", 'icons/obj/ammo.dmi', "boxhrifle", TRUE, 50)
+CREATE_AMMOBOX_VARIANTS(elevenmm, "11x40mm", 'icons/obj/ammo.dmi', "boxhrifle", TRUE, 30)
+
+/////////////////////////////////////////////////////////////////////////////////////////
+// 4.6mm
+/////////////////////////////////////////////////////////////////////////////////////////
+
+// civilian pistols
+CREATE_MAGAZINE_VARIANTS(civ_pequeno, pequeno, "4.6x22mm", 'modular_alpha_gattening/icons/obj/magazines.dmi', "pistol_holdout", TRUE, 8)
+CREATE_MAGAZINE_EXTENDED(civ_pequeno, "4.6x22mm", 'modular_alpha_gattening/icons/obj/magazines.dmi', "smg_light", TRUE, 32)
+// Ammo box
+CREATE_AMMOBOX_VARIANTS(pequeno, "4.6x22mm", 'icons/obj/ammo.dmi', "boxhrifle", TRUE, 64)
+
+/////////////////////////////////////////////////////////////////////////////////////////
+// 12mm - 12.7x50mm
+/////////////////////////////////////////////////////////////////////////////////////////
+
+// scarborough heavy pistol
+CREATE_MAGAZINE_VARIANTS(scar_shortfifty, shortfifty, "12.7x50mm", 'modular_alpha_gattening/icons/obj/magazines.dmi', "pistol_heavy", TRUE, 12)
+// Ammo box
+CREATE_AMMOBOX_VARIANTS(pequeno, "4.6x22mm", 'icons/obj/ammo.dmi', "boxhrifle", TRUE, 48)
+
+/////////////////////////////////////////////////////////////////////////////////////////
+// 10mm caseless - 10x20mm caseless
+/////////////////////////////////////////////////////////////////////////////////////////
+
+// terran arms pistol
+CREATE_MAGAZINE_VARIANTS(tgmc_tenmm, tencaseless, "10x20mm caseless", 'modular_alpha_gattening/icons/obj/magazines.dmi', "pistol_light", TRUE, 20)
+// Ammo box
+CREATE_AMMOBOX_VARIANTS(tencaseless, "10x20mm caseless", 'icons/obj/ammo.dmi', "boxhrifle", TRUE, 60)
+
+/////////////////////////////////////////////////////////////////////////////////////////
+// 11mm caseless - 11x23mm caseless
+/////////////////////////////////////////////////////////////////////////////////////////
+
+// terran arms heavy pistol
+CREATE_MAGAZINE_VARIANTS(tgmc_elevenmm, elevencaseless, "11x23mm caseless", 'modular_alpha_gattening/icons/obj/magazines.dmi', "pistol_medium", TRUE, 14)
+// Ammo box
+CREATE_AMMOBOX_VARIANTS(elevencaseless, "11x23mm caseless", 'icons/obj/ammo.dmi', "boxhrifle", TRUE, 42)
+
+/////////////////////////////////////////////////////////////////////////////////////////
+// 15mm caseless - 15x40mm caseless
+/////////////////////////////////////////////////////////////////////////////////////////
+
+// R76 Xeno Magnum unique
+CREATE_MAGAZINE_VARIANTS(tgmc_xenomag, xenomag, "15x40mmR caseless", 'modular_alpha_gattening/icons/obj/magazines.dmi', "rev", TRUE, 6)
+// Ammo box
+CREATE_AMMOBOX_VARIANTS(xenomag, "15x40mmR caseless", 'icons/obj/ammo.dmi', "boxhrifle", TRUE, 18)
+
+/////////////////////////////////////////////////////////////////////////////////////////
+// 9mm slavic - 9x26mm
+/////////////////////////////////////////////////////////////////////////////////////////
+
+// panslav pistols
+CREATE_MAGAZINE_VARIANTS(panslav_ninemm, nineblyat, "9x26mm", 'modular_alpha_gattening/icons/obj/magazines.dmi', "pistol_medium", TRUE, 13)
+// Ammo box
+CREATE_AMMOBOX_VARIANTS(panslav_ninemm, "9x26mm", 'icons/obj/ammo.dmi', "boxhrifle", TRUE, 39)
+
+/////////////////////////////////////////////////////////////////////////////////////////
+// 6mm rifle - 6x48mm
+/////////////////////////////////////////////////////////////////////////////////////////
+
+// standard intermediate rifle cartridge
+CREATE_MAGAZINE_VARIANTS(standard_sixmm, sixmm, "6x48mm", 'modular_alpha_gattening/icons/obj/magazines.dmi', "rifle_light", TRUE, 21)
+CREATE_MAGAZINE_EXTENDED(standard_sixmm, "6x48mm", 'modular_alpha_gattening/icons/obj/magazines.dmi', "rifle_light_large", TRUE, 41)
+// Ammo box
+CREATE_AMMOBOX_VARIANTS(standard_sixmm, "6x48mm", 'icons/obj/ammo.dmi', "boxhrifle", TRUE, 84)
+
+/////////////////////////////////////////////////////////////////////////////////////////
+// 9mm rifle - 9x74mm
+/////////////////////////////////////////////////////////////////////////////////////////
+
+// standard full power rifle cartridge
+CREATE_MAGAZINE_VARIANTS(standard_ninerifle, ninerifle, "9x74mm", 'modular_alpha_gattening/icons/obj/magazines.dmi', "rifle_medium", TRUE, 15)
+CREATE_MAGAZINE_EXTENDED(standard_ninerifle, "9x74mm", 'modular_alpha_gattening/icons/obj/magazines.dmi', "rifle_medium_large", TRUE, 30)
+// Ammo box
+CREATE_AMMOBOX_VARIANTS(standard_ninerifle, "9x74mm", 'icons/obj/ammo.dmi', "boxhrifle", TRUE, 60)
+
+/////////////////////////////////////////////////////////////////////////////////////////
+// 5mm caseless - 5x40mm caseless
+/////////////////////////////////////////////////////////////////////////////////////////
+
+// hos rifle unique
+CREATE_MAGAZINE_VARIANTS(hos_fivemm, fivemm, "5x40mm", 'modular_alpha_gattening/icons/obj/magazines.dmi', "rifle_caseless", TRUE, 25)
+// Ammo box
+CREATE_AMMOBOX_VARIANTS(hos_fivemm, "5x40mm", 'icons/obj/ammo.dmi', "boxhrifle", TRUE, 50)
+
+/////////////////////////////////////////////////////////////////////////////////////////
+// 5.5mm - 5.5x41mm
+/////////////////////////////////////////////////////////////////////////////////////////
+
+// standard scarborough intermediate rifle cartridge
+CREATE_MAGAZINE_VARIANTS(scar_fivemm, fivemm, "5.5x41mm", 'modular_alpha_gattening/icons/obj/magazines.dmi', "rifle_light_alt", TRUE, 40)
+// Ammo box
+CREATE_AMMOBOX_VARIANTS(scar_fivemm, "5.5x41mm", 'icons/obj/ammo.dmi', "boxhrifle", TRUE, 80)
+
+/////////////////////////////////////////////////////////////////////////////////////////
+// 8.6mm - 8.6x63mm
+/////////////////////////////////////////////////////////////////////////////////////////
+
+// standard scarborough full power rifle cartridge
+CREATE_MAGAZINE_VARIANTS(scar_eightmm, eightbysix, "8.6x63mm", 'modular_alpha_gattening/icons/obj/magazines.dmi', "rifle_c35x", TRUE, 25)
+// Ammo box
+CREATE_AMMOBOX_VARIANTS(scar_eightmm, "8.6x63mm", 'icons/obj/ammo.dmi', "boxhrifle", TRUE, 50)
+
+/////////////////////////////////////////////////////////////////////////////////////////
+// 10mm caseless rifle - 10x45mm caseless
+/////////////////////////////////////////////////////////////////////////////////////////
+
+// standard terran arms full power rifle cartridge
+CREATE_MAGAZINE_VARIANTS(tgmc_stdrifle, colmar, "10x45mm caseless", 'modular_alpha_gattening/icons/obj/magazines.dmi', "rifle_caseless_alt", TRUE, 40)
+CREATE_MAGAZINE_EXTENDED(tgmc_stdrifle, "10x45mm caseless", 'modular_alpha_gattening/icons/obj/magazines.dmi', "rifle_caseless_alt_large", TRUE, 99)
+// Ammo box
+CREATE_AMMOBOX_VARIANTS(tgmc_stdrifle, "10x45mm caseless", 'icons/obj/ammo.dmi', "boxhrifle", TRUE, 80)
 
 /////////////////////////////////////////////////////////////////////////////////////////
 // NEXT AMMO
