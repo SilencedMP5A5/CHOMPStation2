@@ -248,6 +248,35 @@ CREATE_MAGAZINE_EXTENDED(tgmc_stdrifle, "10x45mm caseless", 'modular_alpha_gatte
 CREATE_AMMOBOX_VARIANTS(tgmc_stdrifle, "10x45mm caseless", 'icons/obj/ammo.dmi', "boxhrifle", TRUE, 80)
 
 /////////////////////////////////////////////////////////////////////////////////////////
+// 7.63mm - 7.63x40mm
+/////////////////////////////////////////////////////////////////////////////////////////
+
+// standard panslav rifle cartridge
+CREATE_MAGAZINE_VARIANTS(panslav_stdrifle, blyat, "7.63x40mm", 'modular_alpha_gattening/icons/obj/magazines.dmi', "rifle_medium_alt", TRUE, 30)
+CREATE_MAGAZINE_EXTENDED(panslav_stdrifle, "7.63x40mm", 'modular_alpha_gattening/icons/obj/magazines.dmi', "rifle_medium_alt", TRUE, 45)
+CREATE_MAGAZINE_DRUM(panslav_stdrifle, "7.63x40mm", 'modular_alpha_gattening/icons/obj/magazines.dmi', "rifle_drum", TRUE, 71)
+// Ammo box
+CREATE_AMMOBOX_VARIANTS(tgmc_stdrifle, "7.63x40mm", 'icons/obj/ammo.dmi', "boxhrifle", TRUE, 60)
+
+/////////////////////////////////////////////////////////////////////////////////////////
+// 13mm - 13.5x50mm
+/////////////////////////////////////////////////////////////////////////////////////////
+
+// standard panslav full power rifle cartridge
+CREATE_MAGAZINE_VARIANTS(panslav_stdrifle, bigblyat, "13.5x50mm", 'modular_alpha_gattening/icons/obj/magazines.dmi', "rifle_heavy_alt", TRUE, 20)
+// Ammo box
+CREATE_AMMOBOX_VARIANTS(tgmc_stdrifle, "7.63x40mm", 'icons/obj/ammo.dmi', "boxhrifle", TRUE, 40)
+
+/////////////////////////////////////////////////////////////////////////////////////////
+// 14.5mm - 14.5x120mm
+/////////////////////////////////////////////////////////////////////////////////////////
+
+// big hole puncher
+CREATE_MAGAZINE_VARIANTS(standard_antimat, amr, "14.5x120mm", 'modular_alpha_gattening/icons/obj/magazines.dmi', "rifle_magnum", TRUE, 5)
+// Ammo box
+CREATE_AMMOBOX_VARIANTS(standard_antimat, "14.5x120mm", 'icons/obj/ammo.dmi', "boxhrifle", TRUE, 15)
+
+/////////////////////////////////////////////////////////////////////////////////////////
 // NEXT AMMO
 /////////////////////////////////////////////////////////////////////////////////////////
 

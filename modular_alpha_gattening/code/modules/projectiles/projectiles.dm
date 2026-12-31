@@ -421,6 +421,32 @@ CREATE_PROJECTILE_HOLLOWPOINT(blyat)
 	armor_penetration = BULLET_PENETRATION_POOR
 	BULLET_DEFINE_HUD("pistol_hollow")
 
+
+/////////////////////////////////////////////////////////////////////////////////////////
+// 13mm - 13.5x50mm
+/////////////////////////////////////////////////////////////////////////////////////////
+
+CREATE_PROJECTILE_BASE(bigblyat)
+	damage = BULLET_DAMAGE_MODERATE
+	BULLET_DEFINE_HUD("pistol")
+	fire_sound = 'sound/weapons/gunshot2.ogg'
+	BULLET_DEFINE_STANDARD_MATERIALS
+
+CREATE_PROJECTILE_RUBBER(bigblyat)
+	armor_penetration = BULLET_PENETRATION_POOR
+	damage = BULLET_DAMAGE_MILD
+	agony = BULLET_DAMAGE_HIGH
+	check_armour = "melee"
+	BULLET_DEFINE_BLUNT
+
+CREATE_PROJECTILE_ARMORPIERCING(bigblyat)
+	armor_penetration = BULLET_PENETRATION_GREAT
+	BULLET_DEFINE_HUD("pistol_ap")
+
+CREATE_PROJECTILE_HOLLOWPOINT(bigblyat)
+	armor_penetration = BULLET_PENETRATION_POOR
+	BULLET_DEFINE_HUD("pistol_hollow")
+
 /////////////////////////////////////////////////////////////////////////////////////////
 // 14.5mm - 14.5x120mm
 /////////////////////////////////////////////////////////////////////////////////////////
